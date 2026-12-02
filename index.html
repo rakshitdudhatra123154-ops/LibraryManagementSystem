@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Library Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Library Management System</h1>
+    <section class="card">
+      <h2>Add a Book</h2>
+      <form id="book-form">
+        <input id="title" type="text" placeholder="Book title" required>
+        <input id="author" type="text" placeholder="Author" required>
+        <input id="isbn" type="text" placeholder="ISBN" required>
+        <button type="submit">Add Book</button>
+      </form>
+    </section>
+    <section class="card">
+      <h2>Book Collection</h2>
+      <input id="search" type="search" placeholder="Search by title or author">
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Title</th><th>Author</th><th>ISBN</th><th>Action</th></tr></thead>
+          <tbody id="book-list"></tbody>
+        </table>
+      </div>
+      <p id="empty-message">No books added yet.</p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
